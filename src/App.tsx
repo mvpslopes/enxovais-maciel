@@ -13,7 +13,7 @@ function App() {
   const handleWhatsAppClick = () => {
     const message = "Olá! Vim pelo site da Enxovais Maciel e gostaria de saber mais sobre os serviços de móveis planejados.";
     const phoneNumber = "5531971381729";
-    const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+    const whatsappUrl = `https://api.whatsapp.com/send?phone=${phoneNumber}&text=${encodeURIComponent(message)}`;
     window.open(whatsappUrl, '_blank');
   };
 

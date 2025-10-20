@@ -22,6 +22,13 @@ export default function Hero() {
       </div>
 
       <div className="relative z-10 text-center px-4 max-w-4xl mx-auto">
+        <button
+          onClick={() => scrollToSection('produtos')}
+          className="inline-flex items-center gap-2 mx-auto mb-6 px-4 py-2 rounded-full bg-white/90 text-[#0F3C34] hover:bg-white shadow transition-all"
+          title="Ir para o catálogo"
+        >
+          Novidade: catálogo com compra via WhatsApp
+        </button>
         <h1 className="text-5xl md:text-7xl font-semibold text-white mb-6 animate-fade-in">
           Seu espaço, do seu jeito.
         </h1>
@@ -30,13 +37,13 @@ export default function Hero() {
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center animate-slide-up">
           <button
-            onClick={() => scrollToSection('contato')}
+            onClick={() => scrollToSection('produtos')}
             className="px-8 py-4 text-white rounded-lg font-medium transition-all transform hover:scale-105 flex items-center justify-center gap-2"
             style={{ backgroundColor: '#0F3C34' }}
-            onMouseEnter={(e) => e.target.style.backgroundColor = '#1a4d42'}
-            onMouseLeave={(e) => e.target.style.backgroundColor = '#0F3C34'}
+            onMouseEnter={(e) => (e.target as HTMLButtonElement).style.backgroundColor = '#1a4d42'}
+            onMouseLeave={(e) => (e.target as HTMLButtonElement).style.backgroundColor = '#0F3C34'}
           >
-            Solicite um projeto
+            Comprar agora
             <ArrowRight className="w-5 h-5" />
           </button>
           <button
@@ -45,10 +52,16 @@ export default function Hero() {
           >
             Conheça nossos serviços
           </button>
+          <button
+            onClick={() => scrollToSection('contato')}
+            className="px-8 py-4 bg-white text-[#0F3C34] rounded-lg font-medium hover:bg-gray-100 transition-all transform hover:scale-105 flex items-center justify-center gap-2"
+          >
+            Solicitar orçamento
+          </button>
         </div>
 
         <a
-          href="https://wa.me/5531374117294"
+          href="https://api.whatsapp.com/send?phone=5531374117294"
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center gap-2 mt-8 text-white hover:text-[#C18B5E] transition-colors"
