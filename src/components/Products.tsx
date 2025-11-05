@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { ArrowRight, ShoppingCart, Trash2, Minus, Plus, ArrowUpRight } from 'lucide-react';
 
-type CatalogCategory = 'Entendi' | 'Móveis convencionais' | 'Planejados';
+type CatalogCategory = 'Enxovais' | 'Móveis convencionais' | 'Planejados';
 
 type ProductItem = {
   id: string;
@@ -26,19 +26,19 @@ const CART_KEY = 'enxovais_maciel_cart_v1';
 const catalog: ProductItem[] = [
   {
     id: 'ent-01',
-    name: 'Cabeceira Entendi Minimal',
+    name: 'Cabeceira Enxovais Minimal',
     description: 'Design minimalista com acabamento premium.',
     image: 'https://images.pexels.com/photos/276583/pexels-photo-276583.jpeg?auto=compress&cs=tinysrgb&w=600',
     price: 89900,
-    category: 'Entendi',
+    category: 'Enxovais',
   },
   {
     id: 'ent-02',
-    name: 'Mesa Lateral Entendi',
+    name: 'Mesa Lateral Enxovais',
     description: 'Compacta, elegante e funcional.',
     image: 'https://images.pexels.com/photos/1329711/pexels-photo-1329711.jpeg?auto=compress&cs=tinysrgb&w=600',
     price: 34900,
-    category: 'Entendi',
+    category: 'Enxovais',
   },
   {
     id: 'conv-01',
@@ -210,7 +210,7 @@ export default function Products() {
         </div>
 
         <div className="flex flex-wrap items-center justify-center gap-3 mb-10">
-          <CategoryTab label="Entendi" />
+          <CategoryTab label="Enxovais" />
           <CategoryTab label="Móveis convencionais" />
           <CategoryTab label="Planejados" />
         </div>
